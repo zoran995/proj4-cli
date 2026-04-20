@@ -23,7 +23,7 @@
     "commander": "^14.0.3",
     "pg": "^8.18.0",
     "prettier": "^3.8.1",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   },
   "exports": {
     "./epsg.js": {
